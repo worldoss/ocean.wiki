@@ -4,7 +4,7 @@
 
 **2. Structural Hole** (구조적 공백)
   - Key paper: [Zaheer & Bell(2005)](https://www.dropbox.com/s/yyb4n0fzt9vot1o/%28Zaheer%26Bell%202005%29%20BENEFITING%20FROM%20NETWORK%20POSITION-%20FIRM%20CAPABILITIES%2C%20STRUCTURAL%20HOLES%2C%20AND%20PERFORMANCE.pdf?dl=0)
-  - Lessons : 개인 뿐 아니라 조직/기관도 오픈소스 네트워크의 구조적 공백을 파고들어 전략적 위치를 점유할 수 있음
+  - Lessons : 개인 뿐 아니라 조직/기관(기업,재단,정부기관)도 오픈소스 네트워크의 구조적 공백을 파고들어 전략적 위치를 점유할 수 있음
 
 **3. High and Low-density Models**
   - [지난 워크샵 SPRi 강송희 연구원 발표논문](https://www.dropbox.com/s/fmx3ldnla09jr28/Open%20Source%20Innovation%20Networks-%20Exploring%20High%20and%20Low-%20density%20Models.pdf?dl=0)
