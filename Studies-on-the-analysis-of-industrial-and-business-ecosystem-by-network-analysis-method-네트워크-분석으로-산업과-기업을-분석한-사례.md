@@ -7,4 +7,6 @@
   - Key Paper : [Dietzenbacher et al(2005)](https://www.google.co.kr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwi20r-Oj4PVAhUPaVAKHSrKBCwQFggkMAA&url=https%3A%2F%2Fdialnet.unirioja.es%2Fdescarga%2Farticulo%2F1250453.pdf&usg=AFQjCNHm9f4sC2khAsP2m0IKunc0iJJSFw)
   - Korean paper : [이학래,나주몽 2013](https://www.dropbox.com/s/nejq674u4giypks/%28%EC%9D%B4%ED%95%99%EB%9E%98%2C%20%EB%82%98%EC%A3%BC%EB%AA%BD%202013%29.%EC%82%AC%ED%9A%8C%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%EB%B6%84%EC%84%9D%EC%9D%84_%EC%9D%B4%EC%9A%A9%ED%95%9C_%ED%92%8D%EB%A0%A5%EC%82%B0%EC%97%85_%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC_%EA%B5%AC%EC%A1%B0_%EB%B6%84%EC%84%9D.pdf?dl=0)
   - Lessons : 네트워크 분석으로 전 후방 조직(기업/기관) 간 (오픈소스) 지식의 파급력을 계산할 수 있음
-  - Challenge : 위의 paper 에는 산업연관표를 데이터로 활용했으나, 오픈소스 네트워크에서는 해당 데이터를 대체하는 Measure 를 찾아야 함
+  - Challenge : 위의 paper 에는 한국은행 산업연관표 데이터로 네트워크 분석했으나, 오픈소스 네트워크에서는 산업연관표를 대체하는 Measure 를 찾아야 함
+
+
