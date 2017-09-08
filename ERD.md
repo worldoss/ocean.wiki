@@ -1,6 +1,6 @@
 ## ERD
 
-[ERD](ERD/ERD.png)
+![ERD](https://github.com/worldoss/ocean/blob/master/ERD/ERD.png)
 
 * Entity-Relationship은 추후 추가하겠습니다
 
