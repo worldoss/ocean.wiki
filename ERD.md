@@ -6,4 +6,4 @@
 
 ## 테이블 명세서
 
-[테이블 명세서](ERD/(SPRI)GithubDB.xlsx)
+[테이블 명세서](ERD/(SPRI)GithubDB.xlsx "ERD")
