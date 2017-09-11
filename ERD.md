@@ -6,4 +6,4 @@
 
 ## 테이블 명세서
 
-[테이블 명세서](ERD/(SPRI)GithubDB.xlsx "ERD")
+[테이블 명세서](https://github.com/worldoss/ocean/blob/master/ERD/(SPRI)GithubDB.xlsx)
